@@ -277,15 +277,6 @@ p {
     font-weight: 800;
 }
 
-.tag {
-    display: inline-block;
-    padding: 4px 9px;
-    margin-bottom: 10px;
-    border-radius: 30px;
-    color: var(--mint);
-    background: rgba(120, 227, 195, 0.1);
-    font: 0.72rem "DM Mono", monospace;
-}
 
 /* ==========================================
    PAGE LAYOUT
@@ -315,23 +306,9 @@ p {
     margin: 16px 0 24px;
 }
 
-.code-top {
-    padding: 10px 15px;
-    border-bottom: 1px solid var(--line);
-    color: var(--muted);
-    font: 0.76rem "DM Mono", monospace;
-}
-
-pre {
-    margin: 0;
+.code-content {
     padding: 19px;
     overflow-x: auto;
-    color: #c9d7f5;
-    font: 0.84rem/1.8 "DM Mono", monospace;
-}
-
-.sql-query {
-    padding: 19px;
     color: #c9d7f5;
     font-family: "DM Mono", monospace;
     font-size: 0.84rem;

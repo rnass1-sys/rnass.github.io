@@ -1,23 +1,19 @@
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-
-    <meta
-        name="description"
-        content="A student showcase of HTML, CSS, JavaScript, multimedia, databases, and Internet concepts learned in WEB110."
-    >
-
+    <meta name="description" content="Learn about relational databases, SQL commands, data organization, Internet fundamentals, search engines, email communication, and online security.">
     <title>Databases & Internet | WEB110 Showcase</title>
-    <style>
-    .database-image {
-        width: 100%;
-        border-radius: 12px;
-        margin-bottom: 14px;
-    }
-    </style>
     <link rel="stylesheet" href="style.css">
+    <style>
+        .database-image {
+            width: 100%;
+            border-radius: 12px;
+            margin-bottom: 14px;
+        }
+    </style>
 </head>
 
 <body>
@@ -29,11 +25,7 @@
         <div class="nav-wrap">
 
             <a class="brand" href="index.html">
-                <span class="brand-mark">&lt;/&gt;</span>
-                <span>
-                    WEB110
-                    <span class="gradient-text">Showcase</span>
-                </span>
+                WEB110 Showcase
             </a>
 
             <nav class="nav-links" aria-label="Main navigation">
@@ -47,22 +39,24 @@
         </div>
     </header>
 
+
     <!-- ==========================================
          MAIN CONTENT
     =========================================== -->
     <main>
 
-        <!-- Page Introduction -->
+        <!-- ==========================================
+             PAGE INTRODUCTION
+        =========================================== -->
         <section class="page-intro">
+
             <div class="eyebrow">
                 04 · Data and the connected web
             </div>
 
             <h1>
                 Organize information.
-                <span class="gradient-text">
-                    Connect ideas.
-                </span>
+                Connect ideas.
             </h1>
 
             <p class="lead">
@@ -70,14 +64,18 @@
                 searched, and updated. Internet technologies connect people,
                 devices, and information around the world.
             </p>
+
         </section>
+
 
         <!-- ==========================================
              DATABASE OVERVIEW
         =========================================== -->
         <div class="two-col">
 
+            <!-- Understanding Databases -->
             <div class="card">
+
                 <img src="images/databases.svg" alt="Illustration of a database cylinder" class="database-image">
 
                 <h2>Understanding Databases</h2>
@@ -89,9 +87,12 @@
                     identifies a record, while a foreign key can connect
                     related tables.
                 </p>
+
             </div>
 
+            <!-- Why Databases Matter -->
             <div class="card">
+
                 <h2>Why Databases Matter</h2>
 
                 <p>
@@ -107,9 +108,11 @@
                     columns. Databases support relationships,
                     structured queries, and controlled access.
                 </div>
+
             </div>
 
         </div>
+
 
         <!-- ==========================================
              SQL SECTION
@@ -123,6 +126,7 @@
                 to work with relational databases.
             </p>
 
+            <!-- SQL Commands Table -->
             <div class="table-wrap">
                 <table>
 
@@ -138,40 +142,34 @@
                         <tr>
                             <td>SELECT</td>
                             <td>Retrieve data</td>
-                            <td>
-                                <code>SELECT * FROM Books;</code>
-                            </td>
+                            <td>SELECT * FROM Books;</td>
                         </tr>
 
                         <tr>
                             <td>INSERT</td>
                             <td>Add a record</td>
-                            <td>
-                                <code>INSERT INTO Books ...;</code>
-                            </td>
+                            <td>INSERT INTO Books ...;</td>
                         </tr>
 
                         <tr>
                             <td>UPDATE</td>
                             <td>Modify existing data</td>
-                            <td>
-                                <code>UPDATE Books SET ...;</code>
-                            </td>
+                            <td>UPDATE Books SET ...;</td>
                         </tr>
 
                         <tr>
                             <td>DELETE</td>
                             <td>Remove a record</td>
-                            <td>
-                                <code>DELETE FROM Books WHERE ...;</code>
-                            </td>
+                            <td>DELETE FROM Books WHERE ...;</td>
                         </tr>
                     </tbody>
 
                 </table>
             </div>
 
+            <!-- SQL Query Example -->
             <div class="code-window">
+
                 <div class="code-top">
                     SQL · SAMPLE QUERY
                 </div>
@@ -182,6 +180,7 @@
                     WHERE genre = 'Fantasy'<br>
                     ORDER BY title;
                 </div>
+
             </div>
 
             <p>
@@ -191,6 +190,7 @@
             </p>
 
         </section>
+
 
         <!-- ==========================================
              INTERNET FUNDAMENTALS
@@ -205,7 +205,9 @@
 
             <div class="grid">
 
+                <!-- Search Engines -->
                 <div class="card">
+
                     <div class="card-icon">🔎</div>
 
                     <h3>Search Engines</h3>
@@ -215,9 +217,12 @@
                         by matching queries with indexed webpages.
                         Specific keywords can make searches more effective.
                     </p>
+
                 </div>
 
+                <!-- Email -->
                 <div class="card">
+
                     <div class="card-icon">✉</div>
 
                     <h3>Email</h3>
@@ -228,9 +233,12 @@
                         careful attachment handling help make
                         messages effective.
                     </p>
+
                 </div>
 
+                <!-- Online Security -->
                 <div class="card">
+
                     <div class="card-icon">🛡</div>
 
                     <h3>Online Security</h3>
@@ -240,11 +248,13 @@
                         software updates, and caution with unexpected links
                         or requests for personal information.
                     </p>
+
                 </div>
 
             </div>
 
         </section>
+
 
         <!-- ==========================================
              SUMMARY SECTION
@@ -254,6 +264,7 @@
             <h2>Putting the Concepts Together</h2>
 
             <div class="card">
+
                 <p>
                     A typical data-driven website combines several
                     technologies. HTML structures the page, CSS styles it,
@@ -262,6 +273,7 @@
                     site needs. Images and multimedia help present that
                     information clearly.
                 </p>
+
             </div>
 
         </section>
@@ -273,7 +285,7 @@
     =========================================== -->
     <footer class="site-footer">
         Created as a WEB110 learning project·
-        <span>Keep learning. Keep building.</span>
+        Keep learning. Keep building.
     </footer>
 
 </body>

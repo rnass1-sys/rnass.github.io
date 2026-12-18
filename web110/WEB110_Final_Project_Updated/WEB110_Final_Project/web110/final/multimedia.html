@@ -1,0 +1,309 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Explore web multimedia concepts, including raster and vector graphics, image formats, audio, video, accessibility, and effective media design.">
+
+    <title>Images &amp; Multimedia | WEB110 Showcase</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- ==========================================
+         HEADER & NAVIGATION
+    =========================================== -->
+    <header class="site-header">
+        <div class="nav-wrap">
+
+            <a class="brand" href="index.html">
+                WEB110 Showcase
+            </a>
+
+            <nav class="nav-links" aria-label="Main navigation">
+                <a href="index.html">Home</a>
+                <a href="html-css.html">HTML &amp; CSS</a>
+                <a href="javascript.html">JavaScript</a>
+                <a href="multimedia.html" aria-current="page">Multimedia</a>
+                <a href="databases.html">Databases</a>
+            </nav>
+
+        </div>
+    </header>
+
+    <!-- ==========================================
+         MAIN CONTENT
+    =========================================== -->
+    <main>
+
+        <!-- ==========================================
+             PAGE INTRODUCTION
+        =========================================== -->
+        <section class="page-intro">
+
+            <div class="eyebrow">
+                03 · Images and rich content
+            </div>
+
+            <h1>
+                Make information visual.
+            </h1>
+
+            <p class="lead">
+                Images, audio, video, and embedded media can make a
+                website more engaging and help communicate information
+                in different ways.
+            </p>
+
+        </section>
+
+        <!-- ==========================================
+             IMAGE TYPES OVERVIEW
+        =========================================== -->
+        <div class="two-col">
+
+            <!-- Raster Graphics -->
+            <div class="card">
+
+                <img src="images/multimedia.svg" alt="Play button and audio waveform illustration" style="width: 100%; border-radius: 12px; margin-bottom: 14px;">
+
+                <h2>Raster graphics</h2>
+
+                <p>
+                    Raster images are made from a grid of pixels.
+                    JPEG and PNG are common raster formats.
+                    Photographs are usually raster images.
+                    Enlarging a raster image too much can make
+                    it look pixelated.
+                </p>
+
+            </div>
+
+            <!-- Vector Graphics -->
+            <div class="card">
+
+                <h2>Vector graphics</h2>
+
+                <p>
+                    Vector graphics use paths, shapes, and mathematical
+                    descriptions rather than a fixed grid of pixels.
+                    SVG is a common vector format. Vector artwork
+                    can usually be resized without losing sharpness.
+                </p>
+
+                <div class="callout">
+                    Choose a format based on the image's purpose,
+                    quality needs, transparency, and file size.
+                </div>
+
+            </div>
+
+        </div>
+
+        <!-- ==========================================
+             IMAGE FORMAT COMPARISON
+        =========================================== -->
+        <section class="section">
+
+            <h2>Comparing image formats</h2>
+
+            <div class="table-wrap">
+                <table>
+
+                    <thead>
+                        <tr>
+                            <th>Format</th>
+                            <th>Type</th>
+                            <th>Common use</th>
+                        </tr>
+                    </thead>
+
+                    <tbody>
+                        <tr>
+                            <td>JPEG / JPG</td>
+                            <td>Raster</td>
+                            <td>
+                                Photographs; lossy compression keeps
+                                file sizes smaller.
+                            </td>
+                        </tr>
+
+                        <tr>
+                            <td>PNG</td>
+                            <td>Raster</td>
+                            <td>
+                                Graphics that need transparency
+                                or crisp edges.
+                            </td>
+                        </tr>
+
+                        <tr>
+                            <td>GIF</td>
+                            <td>Raster</td>
+                            <td>
+                                Simple animations and limited-color graphics.
+                            </td>
+                        </tr>
+
+                        <tr>
+                            <td>SVG</td>
+                            <td>Vector</td>
+                            <td>
+                                Logos, icons, and illustrations
+                                that need to scale.
+                            </td>
+                        </tr>
+                    </tbody>
+
+                </table>
+            </div>
+
+        </section>
+
+        <!-- ==========================================
+             HTML MULTIMEDIA EXAMPLES
+        =========================================== -->
+        <section class="section">
+
+            <h2>HTML multimedia examples</h2>
+
+            <p>
+                HTML includes elements for displaying images,
+                playing media, and embedding other content.
+                These examples show the basic syntax.
+            </p>
+
+            <!-- Image Example -->
+            <div>
+                <h3>Image</h3>
+
+                <div class="code-content">
+                    <img src="images/photo.jpg" alt="A peaceful lake surrounded by misty trees, reflecting a deep blue twilight sky, with tall grasses along the shoreline." width="600" height="400" style="max-width: 100%; height: auto;">
+                </div>
+            </div>
+
+            <!-- Audio and Video Examples -->
+            <div>
+
+                    <h3>AUDIO AND VIDEO</h3>
+
+                <div class="code-content">
+                    
+                    <h3>Audio</h3>
+                    <div class="code-content">
+                        <audio controls>
+                            <source src="sample.mp3" type="audio/mpeg">
+                            Your browser does not support the audio element.
+                        </audio>
+                    </div>
+                    
+                    <h3>Video</h3>
+                    <p>Watch the video example below.</p>
+
+                    <div class="code-content">
+                        <video controls width="500" style="max-width: 100%; height: auto;">
+
+                            <source src="https://media.w3.org/2010/05/video/movie_5.webm" type="video/webm">
+
+                            <source src="https://media.w3.org/2010/05/video/movie_5.ogv" type="video/ogg">
+
+                            <source src="https://media.w3.org/2010/05/video/movie.mp4" type="video/mp4">
+                            Your browser does not support the video element.
+
+                        </video>
+                    </div>
+                                
+                    <!-- YouTube Video Example -->
+                    <div>
+                        <h3>YouTube Video</h3>
+
+                        <div class="code-content">
+                            <iframe
+                                width="560"
+                                height="315"
+                                src="https://www.youtube.com/embed/s1LUXQWzCno"
+                                title="YouTube video player"
+                                style="max-width: 100%; border: 0;"
+                                allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+                                referrerpolicy="strict-origin-when-cross-origin"
+                                allowfullscreen>
+                            </iframe>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+
+            <!-- Accessibility Reminder -->
+            <div class="callout">
+                Use descriptive alternative text for meaningful images.
+                Provide captions or transcripts when appropriate,
+                and avoid autoplaying audio or video.
+            </div>
+
+        </section>
+
+        <!-- ==========================================
+             MEDIA DESIGN BEST PRACTICES
+        =========================================== -->
+        <section class="section">
+
+            <h2>Designing for useful media</h2>
+
+            <div class="grid">
+
+                <!-- File Optimization -->
+                <div class="card">
+
+                    <h3>Optimize file size</h3>
+
+                    <p>
+                        Compress images and choose suitable dimensions
+                        to help pages load efficiently.
+                    </p>
+
+                </div>
+
+                <!-- Accessibility -->
+                <div class="card">
+
+                    <h3>Respect accessibility</h3>
+
+                    <p>
+                        Use alt text, captions, controls, and
+                        accessible alternatives for media content.
+                    </p>
+
+                </div>
+
+                <!-- Purposeful Media -->
+                <div class="card">
+
+                    <h3>Use media purposefully</h3>
+
+                    <p>
+                        Choose visuals and sound that support
+                        the message instead of distracting from it.
+                    </p>
+
+                </div>
+
+            </div>
+
+        </section>
+
+    </main>
+
+    <!-- ==========================================
+         FOOTER
+    =========================================== -->
+    <footer class="site-footer">
+        Created as a WEB110 learning project ·
+        Keep learning. Keep building.
+    </footer>
+
+</body>
+</html>
